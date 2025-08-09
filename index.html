@@ -1,0 +1,110 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gururaj Nijalingappa Mali — Portfolio</title>
+  <meta name="description" content="Portfolio of Gururaj Nijalingappa Mali — Computer Science Engineering Student" />
+  <style>
+    :root{--accent:#0b5fff;--bg:#0f1724;--card:#f8fafc;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter, ui-sans-serif, system-ui; margin:0; background:#fff; color:#0b1220; line-height:1.5}
+    .container{max-width:980px;margin:36px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .avatar{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:1.2rem}
+    h1{margin:0}
+    p.lead{margin:6px 0;color:var(--muted)}
+    nav a{margin-left:12px;text-decoration:none;color:var(--accent);font-weight:600}
+    section{margin-top:28px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}nav{display:none}}
+    .card{background:linear-gradient(180deg,#fff,#fbfdff);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(10,20,40,0.06)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .badge{background:#eef2ff;border-radius:8px;padding:6px 10px;font-size:0.9rem}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    @media (max-width:700px){.projects{grid-template-columns:1fr}}
+    .proj{border-radius:10px;padding:12px;background:linear-gradient(180deg,#fff,#f8fbff);border:1px solid #eef2f8}
+    .proj h4{margin:0 0 6px 0}
+    .small{font-size:0.9rem;color:var(--muted)}
+    footer{margin-top:36px;text-align:center;color:var(--muted);font-size:0.9rem}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-outline{border:1px solid #e6eefc;color:var(--accent)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">GM</div>
+        <div>
+          <h1>Gururaj Nijalingappa Mali</h1>
+          <p class="lead">B.E. Computer Science Engineering • Aspiring Software Engineer • Bagalkot, India</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section id="about" class="card">
+          <h2>About Me</h2>
+          <p class="small">I am a Computer Science Engineering student at Basaveshwar Engineering College, graduating in 2026 with a CGPA of 7.97. I have a strong foundation in Data Structures and Algorithms, web development, and OOP. I aim to contribute to dynamic organizations by developing scalable and efficient solutions.</p>
+        </section>
+
+        <section id="projects">
+          <h2>Projects</h2>
+          <div class="projects">
+            <article class="proj">
+              <h4>Quick Rent — Room & House Renting Platform</h4>
+              <p class="small">A web platform that simplifies renting for students and middle-class families by enabling direct owner-tenant interactions without brokers.</p>
+              <p class="small"><strong>Features:</strong> Property listing with filters for location and budget, direct owner contact.</p>
+              <p class="small"><strong>Tech Stack:</strong> HTML, CSS, JavaScript, MongoDB</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="education" class="card">
+          <h2>Education</h2>
+          <p class="small"><strong>B.E. in Computer Science Engineering</strong><br>Basaveshwar Engineering College, Bagalkot (2026) — CGPA: 7.97</p>
+          <p class="small"><strong>PUC (Class XII)</strong> — Karnataka Board, 2022, 89.83%</p>
+          <p class="small"><strong>SSLC (Class X)</strong> — Karnataka Board, 2020, 95.52%</p>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3 id="skills">Skills</h3>
+          <div class="skills">
+            <span class="badge">Python</span>
+            <span class="badge">C</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">MongoDB</span>
+            <span class="badge">DSA</span>
+            <span class="badge">OOP</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Contact</h3>
+          <p class="small">Mobile: +91-8867074831</p>
+          <p class="small">Email: <a href="mailto:gururajnmali04@gmail.com">gururajnmali04@gmail.com</a></p>
+          <p class="small">Location: Bagalkot, India</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p>Made with ❤ by Gururaj Nijalingappa Mali — Last updated: August 2025</p>
+    </footer>
+  </div>
+</body>
+</html>
